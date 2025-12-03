@@ -22,7 +22,7 @@ class MainActivity : ComponentActivity() {
                     modifier = Modifier.fillMaxSize(),
                     color = MaterialTheme.colorScheme.background
                 ) {
-                    Greeting("World")
+                    Greeting("Morgan")
                 }
             }
         }
@@ -41,6 +41,6 @@ fun Greeting(name: String) {
 @Composable
 fun GreetingPreview() {
     MyApplicationTheme {
-        Greeting("World")
+        Greeting("Morgan")
     }
 }
